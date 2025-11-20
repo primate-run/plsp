@@ -1,0 +1,9 @@
+{
+  "name": "@plsp/monorepo",
+  "type": "module",
+  "license": "MIT",
+  "private": true,
+  "devDependencies": {
+    "@types/node": "^24.10.1"
+  }
+}

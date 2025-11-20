@@ -1,0 +1,28 @@
+{
+  "name": "@plsp/svelte",
+  "version": "0.1.0",
+  "description": "Primate Svelte language server",
+  "homepage": "https://primate.run/docs/frontend/svelte#language-server",
+  "bugs": "https://github.com/primate-run/primate/issues",
+  "license": "MIT",
+  "files": [
+    "/src/**/*.js",
+    "!/**/*.spec.*"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/primate-run/plsp",
+    "directory": "packages/svelte"
+  },
+  "dependencies": {
+    "svelte2tsx": "^0.7.45"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "peerDependencies": {
+    "typescript": "5"
+  },
+  "main": "src/index.js",
+  "type": "commonjs"
+}
